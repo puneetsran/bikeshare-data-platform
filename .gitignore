@@ -1,0 +1,23 @@
+# Python
+.venv/
+__pycache__/
+*.pyc
+
+# Data stays local (data.nosync is skipped by iCloud; data is a link to it)
+data
+data/
+data.nosync/
+
+# Secrets and keys: never commit
+.env
+*.pem
+*.p8
+*.key
+
+# Tool output
+logs/
+target/
+dbt_packages/
+*.tfstate*
+.terraform/
+.DS_Store
